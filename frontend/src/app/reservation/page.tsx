@@ -106,14 +106,7 @@ export default function BookingForm() {
 
   return (
     <main className="min-h-screen mt-32 pt-16 px-8 bg-gray-50 flex flex-col items-center">
-      {/* Left image */}
       <div className="flex justify-center items-start gap-10 mb-10">
-        <img
-          src="/images/left-banner.jpg" // change this to your own image path
-          alt="Left Banner"
-          className="hidden md:block w-48 h-[600px] object-cover rounded-xl border-4 border-transparent animate-borderGlow"
-        />
-
         {/* Form */}
         <form
           onSubmit={handleSubmit}
@@ -186,13 +179,6 @@ export default function BookingForm() {
           {success && <p className="text-green-500 text-sm">{success}</p>}
           {error && <p className="text-red-500 text-sm">{error}</p>}
         </form>
-
-        {/* Right image */}
-        <img
-          src="/images/right-banner.jpg" // change this too
-          alt="Right Banner"
-          className="hidden md:block w-48 h-[600px] object-cover rounded-xl border-4 border-transparent animate-borderGlow"
-        />
       </div>
       {!session && (
         <div className="flex justify-center items-center gap-3 pt-2 border-t mt-4">
